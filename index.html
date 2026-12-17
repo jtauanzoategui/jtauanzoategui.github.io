@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Javier Tau Anzoátegui</title>
+<meta name="description" content="Javier Tau Anzoátegui, Licenciado en Ciencias Físicas (UBA). Redes de nanohilos y computación neuromórfica.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Javier Tau Anzoátegui">
+<meta property="og:description" content="Licenciado en Ciencias Físicas (UBA). Redes autoensambladas de nanohilos y computación neuromórfica.">
+<meta property="og:url" content="https://jtauanzoategui.github.io/">
+<meta property="og:image" content="https://jtauanzoategui.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Red de nanohilos: a la izquierda la imagen de microscopio sintética, a la derecha su grafo de conexión en rojo">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#a51c30;--ink:#222222;--soft:#555555;--rule:#e3e3e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;background:#ffffff}
+body{margin:0;background:#ffffff;color:var(--ink);font:17px/1.6 "Source Sans 3","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.2;font-weight:700}
+a{color:var(--red)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(4vw,18px)}
+p{max-width:68ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--red);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.top .nm{color:#fff;text-decoration:none;font-size:20px;font-weight:600}
+#menu{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+#menu a{color:#fff;text-decoration:none;font-size:16px}
+#menu a:hover{text-decoration:underline}
+#tog{display:none;background:transparent;color:#fff;border:0;font:inherit;font-size:16px;min-height:44px;padding:0 4px;cursor:pointer}
+#tog:focus-visible,#menu a:focus-visible{outline-color:#fff}
+@media(max-width:800px){
+ #tog{display:block}
+ #menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:#8e1828;padding:0 max(4vw,18px) 8px}
+ #menu.open{display:flex}
+ #menu a{display:block;padding:12px 0;border-top:1px solid #ffffff33}
+}
+</style>
+<div class="top"><div class="wrap">
+  <a class="nm" href="#inicio">Javier Tau Anzoátegui</a>
+  <button id="tog" aria-expanded="false" aria-controls="menu">Menú ☰</button>
+  <ul id="menu">
+    <li><a href="#investigacion">Investigación</a></li>
+    <li><a href="#publicaciones">Publicaciones</a></li>
+    <li><a href="#trayectoria">Trayectoria</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#english" lang="en">English</a></li>
+  </ul>
+</div></div>
+
+<style>
+.intro{padding-block:44px 36px}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:start}
+.intro h1{font-size:clamp(34px,4.6vw,46px);color:var(--ink)}
+.intro .role{font-size:20px;color:var(--soft);margin:6px 0 22px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;border-radius:3px}
+.btn:hover{background:#86152a}
+figure{margin:0}
+.plot{background:#ffffff;position:relative;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+#sl{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.plot:has(#sl:focus-visible) #hdl circle{stroke-width:4}
+#net{width:100%;height:auto;display:block}
+figcaption{font-size:14px;line-height:1.5;color:#666;margin-top:8px;text-align:right}
+@media(max-width:800px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="inicio">
+<div class="intro"><div class="wrap">
+  <div>
+    <h1>Javier Tau Anzoátegui</h1>
+    <div class="role">Licenciado en Ciencias Físicas · Nanoestructuras y computación neuromórfica</div>
+    <p>Mi trabajo se centra en redes autoensambladas de nanohilos metálicos con respuesta memristiva, como sustrato para computación neuromórfica en hardware, y en la extracción de su topología de interconexión a partir de fotomicrografías mediante procesamiento de imágenes.</p>
+    <p>Licenciado en Ciencias Físicas (FCEyN, UBA), con tesis en el LINE (UNSAM).</p>
+    <div class="acts">
+      <a class="btn" href="mailto:jtauanzoategui@unsam.edu.ar">Contacto</a>
+      <a href="cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      <a href="cv_en.pdf" target="_blank" rel="noopener" lang="en">CV in English</a>
+      <a href="https://orcid.org/0009-0007-9658-5654">ORCID</a>
+      <a href="https://github.com/jtauanzoategui">GitHub</a>
+    </div>
+  </div>
+  <figure>
+    <div class="plot">
+    <svg id="net" viewBox="0 0 1200 800" role="img" aria-label="Imagen sintética interactiva de una red de nanohilos: a un lado de una línea divisoria móvil se ve la fotomicrografía sintética y al otro los mismos hilos en rojo con nodos en cada cruce">
+      <defs><clipPath id="L"><rect id="cl" x="0" y="0" width="600" height="800"/></clipPath><clipPath id="R"><rect id="cr" x="600" y="0" width="600" height="800"/></clipPath></defs>
+      <rect width="1200" height="800" fill="#111111"/>
+      <image href="red/micro.jpg" x="0" y="0" width="1200" height="800" clip-path="url(#L)"/>
+      <image href="red/graph.svg" x="0" y="0" width="1200" height="800" clip-path="url(#R)"/>
+      <g id="hdl" transform="translate(600 0)"><line x1="0" y1="0" x2="0" y2="800" stroke="#a51c30" stroke-width="4"/><circle cx="0" cy="400" r="30" fill="#ffffff" stroke="#a51c30" stroke-width="4"/><path d="M-6 388 L-18 400 L-6 412 Z M6 388 L18 400 L6 412 Z" fill="#a51c30"/></g>
+    </svg>
+    <input id="sl" type="range" min="0" max="1200" step="12" value="600" aria-label="Mover la división entre la imagen de los nanohilos y su grafo de conexión">
+    </div>
+    <figcaption>Imagen sintética generada con <a href="https://github.com/jtauanzoategui/pics2graph">pics2graph</a>.</figcaption>
+  </figure>
+</div></div>
+
+<style>
+section{padding-block:34px}
+section h2{color:var(--red);font-size:28px;padding-bottom:8px;border-bottom:2px solid var(--red);margin-bottom:22px}
+h3{font-size:19px;color:var(--ink)}
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.lines h3{margin-bottom:8px}
+.lines p{margin:0}
+.kw{margin-top:22px;color:var(--soft)}
+@media(max-width:800px){.lines{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section id="investigacion"><div class="wrap">
+  <h2>Líneas de investigación</h2>
+  <div class="lines">
+    <div><h3>Redes autoensambladas de nanohilos</h3><p>Síntesis por métodos húmedos y caracterización de ensambles aleatorios de nanohilos metálicos, cuya topología de interconexión emerge del proceso de deposición y no de un diseño previo.</p></div>
+    <div><h3>Memristividad y computación neuromórfica</h3><p>Las uniones entre nanohilos presentan conmutación resistiva dependiente de la historia eléctrica, análoga a la plasticidad sináptica. Esto posiciona a estas redes como sustrato para computación bioinspirada implementada en hardware. Estudio complementario de dispositivos memristivos basados en GCMO.</p></div>
+    <div><h3>Grafos de interconexión desde imágenes</h3><p>Desarrollo de un método de procesamiento de imágenes para obtener el grafo de conexión de la red a partir de fotomicrografías ópticas, como insumo para modelar su respuesta eléctrica colectiva.</p></div>
+  </div>
+  <p class="kw"><b>Temas:</b> materia condensada, nanoestructuras, memristores, electrónica, procesamiento de imágenes, Python.</p>
+</div></section>
+
+<style>
+.pub{margin:0 0 28px;padding:0}
+.pub li{list-style:none}
+.pub .t{font-weight:700;font-size:18px}
+.pub .a{color:var(--soft)}
+.list{margin:0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.list li:first-child{border-top:1px solid var(--rule)}
+.list .y{color:var(--soft)}
+.list .w{color:var(--soft);font-size:16px}
+h3.sub{margin:0 0 10px}
+</style>
+<section id="publicaciones"><div class="wrap">
+  <h2>Publicaciones y presentaciones</h2>
+  <h3 class="sub">Artículos</h3>
+  <ol class="pub"><li>
+    <div class="t">Nanowire networks’ interconnection graphs from their photomicrographs</div>
+    <div class="a"><u>Tau Anzoátegui J.</u>, Diaz Schneider J.I., Martínez E.D., Levy P., Filevich O., Quinteros C.</div>
+    <div><i>Anales AFA</i> 37(3), 51–55 (2026). DOI: <a href="https://doi.org/10.31527/analesafa.2026.37.3.51-55">10.31527/analesafa.2026.37.3.51-55</a></div>
+  </li></ol>
+  <h3 class="sub">Reuniones científicas y charlas</h3>
+  <ul class="list" id="talks"></ul>
+</div></section>
+
+<style>
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.collab{margin-top:30px}
+.collab dl{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 20px;margin:10px 0 0}
+.collab dt{font-weight:600}
+.collab dd{margin:0;color:var(--soft)}
+@media(max-width:800px){.tl{grid-template-columns:minmax(0,1fr)}.collab dl{grid-template-columns:minmax(0,1fr);gap:2px}.collab dd{margin-bottom:10px}}
+</style>
+<section id="trayectoria"><div class="wrap">
+  <h2>Trayectoria</h2>
+  <div class="tl">
+    <div><h3 class="sub">Formación</h3><ul class="list" id="edu"></ul></div>
+    <div><h3 class="sub">Docencia, escuelas y divulgación</h3><ul class="list" id="other"></ul></div>
+  </div>
+  <div class="collab">
+    <h3>Proyectos y colaboraciones</h3>
+    <dl>
+      <dt>Proyectos</dt><dd>Nanoestructuras Neuromórficas Autoensambladas (colaboración UNSAM–CNEA) · IA CoNSoFi, consorcio nacional de materiales para computación alternativa</dd>
+      <dt>Centro Atómico Bariloche</dt><dd>Dr. P. Levy, Dr. E. Martínez, Lic. J.I. Diaz Schneider</dd>
+      <dt>Centro Atómico Constituyentes y UTN</dt><dd>Dra. L. Granja, Lic. E. Agoff · Ing. S. Pazos</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section id="english" lang="en"><div class="wrap">
+  <h2>In English</h2>
+  <p>I am a physicist (Licenciado en Ciencias Físicas, University of Buenos Aires) working on self-assembled metallic nanowire networks as a substrate for hardware-based neuromorphic computing. Wire–wire junctions exhibit history-dependent resistive switching, giving the network memristive collective behaviour. My thesis, carried out at LINE (UNSAM), developed a method to extract the interconnection graph of these networks from optical micrographs.</p>
+  <p>Current collaborations with Centro Atómico Bariloche, Centro Atómico Constituyentes and UTN. <a href="cv_en.pdf" target="_blank" rel="noopener">Full CV (PDF)</a>. Contact: <a href="mailto:jtauanzoategui@unsam.edu.ar">jtauanzoategui@unsam.edu.ar</a></p>
+</div></section>
+
+<style>
+.ct{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 24px}
+.ct dt{font-weight:600}
+.ct dd{margin:0;overflow-wrap:anywhere}
+footer{margin-top:30px;background:var(--red);color:#fff;padding-block:18px;font-size:15px}
+</style>
+<section id="contacto"><div class="wrap">
+  <h2>Contacto</h2>
+  <dl class="ct">
+    <dt>Email</dt><dd><a href="mailto:jtauanzoategui@unsam.edu.ar">jtauanzoategui@unsam.edu.ar</a></dd>
+    <dt>ORCID</dt><dd><a href="https://orcid.org/0009-0007-9658-5654">0009-0007-9658-5654</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/jtauanzoategui">jtauanzoategui</a></dd>
+    <dt>CV</dt><dd><a href="cv.pdf" target="_blank" rel="noopener">Español (PDF)</a> · <a href="cv_en.pdf" target="_blank" rel="noopener" lang="en">English (PDF)</a></dd>
+  </dl>
+</div></section>
+</main>
+<footer><div class="wrap">Javier Tau Anzoátegui · Buenos Aires, Argentina</div></footer>
+
+<script>
+{
+const talks=[
+ ["2026","Charla oral (coautor)","Ensambles nanoestructurados de unidades memristivas para computación bioinspirada en hardware","111.ª Reunión de la AFA, Catamarca"],
+ ["2026","Póster","Obtención de grafos de conexión de autoensamblados neuromórficos a partir de sus fotomicrografías","NANO 2026, UNSAM"],
+ ["2026","Seminario","Obtención de grafos de conexión de autoensamblados neuromórficos a partir de sus fotomicrografías","Dispositivos y Sensores, Centro Atómico Bariloche"],
+ ["2025","Póster","Representación en grafos a partir de imágenes ópticas de nanohilos","X Reunión Nacional de Sólidos, Bariloche"],
+ ["2025","Visita científica","Síntesis y caracterización de ensambles de nanohilos por métodos húmedos","Centro Atómico Bariloche"],
+ ["2024","Póster (coautor)","Memristividad y comportamiento neuromórfico en dispositivos basados en GCMO","109.ª Reunión de la AFA, San Luis"]];
+const edu=[
+ ["2026","Licenciatura en Ciencias Físicas","FCEyN, UBA. Tesis en el LINE (UNSAM): grafos de conexión de autoensamblados neuromórficos a partir de fotomicrografías"],
+ ["2023","Laboratorio Avanzado","Propiedades eléctricas de memristores basados en GCMO. Lab. de Bajas Temperaturas (UBA) y LINE (UNSAM)"]];
+const other=[
+ ["2026","XV Escuela Internacional NanoAndes","Nanomateriales y nanotecnología. Centro Atómico Bariloche"],
+ ["2025–26","Ayudante de Segunda","Laboratorio de Electromagnetismo, Depto. de Física, UBA"],
+ ["2025","Escuela con la Dra. Zdenka Kuncic","Programa Maldacena, Instituto Balseiro"],
+ ["2022","Expositor en Tecnópolis","Comunicación pública de la ciencia, Ministerio de Ciencia"]];
+const li4=r=>`<li><span class="y">${r[0]}</span><div><i>${r[1]}.</i> ${r[2]}<div class="w">${r[3]}</div></div></li>`;
+const li3=r=>`<li><span class="y">${r[0]}</span><div><b>${r[1]}</b><div class="w">${r[2]}</div></div></li>`;
+document.getElementById('talks').innerHTML=talks.map(li4).join('');
+document.getElementById('edu').innerHTML=edu.map(li3).join('');
+document.getElementById('other').innerHTML=other.map(li3).join('');
+
+const tog=document.getElementById('tog'),menu=document.getElementById('menu');
+tog.addEventListener('click',()=>{const o=menu.classList.toggle('open');tog.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');tog.setAttribute('aria-expanded',false)}});
+
+const cl=document.getElementById('cl'),cr=document.getElementById('cr'),hdl=document.getElementById('hdl'),sl=document.getElementById('sl'),plot=document.querySelector('.plot'),svg=document.getElementById('net');
+const setX=x=>{x=Math.max(0,Math.min(1200,x));cl.setAttribute('width',x);cr.setAttribute('x',x);cr.setAttribute('width',1200-x);hdl.setAttribute('transform',`translate(${x} 0)`);sl.value=x};
+const fromEv=e=>{const r=svg.getBoundingClientRect();setX((e.clientX-r.left)/r.width*1200)};
+let drag=false;
+plot.addEventListener('pointerdown',e=>{drag=true;plot.setPointerCapture(e.pointerId);fromEv(e)});
+plot.addEventListener('pointermove',e=>{if(drag)fromEv(e)});
+const end=()=>{drag=false};plot.addEventListener('pointerup',end);plot.addEventListener('pointercancel',end);
+sl.addEventListener('input',()=>setX(+sl.value));
+setX(600);
+}
+</script>
+</body>
+</html>
